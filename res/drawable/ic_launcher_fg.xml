@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 108x108 adaptive-icon foreground, D2 "spin trail": an open ring (the spin), the eccentric mass, and two buzz arcs
+     in the ring's gap. Kept within ~33 units of the centre: ColorOS crops the 108 canvas much tighter than the 66-unit safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <group android:translateY="3">
+        <!-- spin trail: 310 degrees of ring, open towards the top right -->
+        <path android:strokeColor="#111111" android:strokeWidth="6.5" android:strokeLineCap="round"
+            android:pathData="M66.21,39.45 A19,19 0 1,1 50.70,35.29" />
+        <!-- eccentric mass with its shaft hole (even-odd cut), thrown towards the gap -->
+        <group android:rotation="-75" android:pivotX="54" android:pivotY="54">
+            <path android:fillColor="#111111" android:fillType="evenOdd"
+                android:pathData="M54,42.5 A11.5,11.5 0 0,1 54,65.5 Z M61.8,54 a2.9,2.9 0 1,1 -5.8,0 a2.9,2.9 0 1,1 5.8,0 Z" />
+        </group>
+        <!-- buzz arcs in the gap -->
+        <path android:strokeColor="#111111" android:strokeWidth="3.4" android:strokeLineCap="round"
+            android:pathData="M51.82,29.1 A25,25 0 0,1 68.34,33.52 M52.94,23.52 A30.5,30.5 0 0,1 70.16,28.14" />
+    </group>
+</vector>
